@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manpreet Singh — Full-Stack Web Developer | WordPress &amp; WooCommerce Specialist</title>
+  <meta name="description" content="Manpreet Singh is a Full-Stack Web Developer with 7 years of experience, specialising in custom WordPress themes and plugins, WooCommerce extensions, PHP &amp; MySQL backends and modern web applications.">
+  <meta name="author" content="Manpreet Singh">
+  <meta name="theme-color" content="#0a0a0f">
+
+  <!-- Open Graph / social. Replace og:url with your live domain and make og:image an absolute URL once deployed. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Manpreet Singh — Full-Stack Web Developer">
+  <meta property="og:description" content="Custom WordPress plugins, WooCommerce extensions and modern PHP web applications.">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta property="og:url" content="https://your-domain.com/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+
+  <!-- Apply the saved theme before first paint (dark is the default) -->
+  <script>
+    document.documentElement.classList.add('js');
+    try { document.documentElement.dataset.theme = localStorage.getItem('theme') || 'dark'; } catch (e) {}
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Manpreet Singh",
+    "jobTitle": "Full-Stack Web Developer",
+    "worksFor": { "@type": "Organization", "name": "Neoventis" },
+    "address": { "@type": "PostalAddress", "addressLocality": "Chandigarh" },
+    "sameAs": ["https://github.com/manpreetdev21", "https://profiles.wordpress.org/manpreetdev21/"],
+    "knowsAbout": ["PHP", "WordPress", "WooCommerce", "MySQL", "JavaScript", "Laravel", "React"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="logo" href="#home" aria-label="Manpreet Singh — home">MS<span>.</span></a>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="assets/resume/resume.pdf?v=6" download="Manpreet-Singh-Resume.pdf">
+          <i class="bi bi-download" aria-hidden="true"></i> Resume
+        </a>
+      </div>
+
+      <div class="nav-controls">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to light theme">
+          <i class="bi bi-sun icon-sun" aria-hidden="true"></i>
+          <i class="bi bi-moon-stars icon-moon" aria-hidden="true"></i>
+        </button>
+        <button class="icon-btn nav-toggle" type="button" aria-label="Toggle navigation menu" aria-controls="nav-menu" aria-expanded="false">
+          <i class="bi bi-list icon-open" aria-hidden="true"></i>
+          <i class="bi bi-x-lg icon-close" aria-hidden="true"></i>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ Hero ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow reveal"><span class="eyebrow-dot" aria-hidden="true"></span>Hi, I'm Manpreet Singh</p>
+          <h1 class="hero-title reveal" id="hero-title" style="--delay: 80ms">
+            Building powerful web experiences through <span class="text-gradient">clean code</span> &amp; creative solutions.
+          </h1>
+          <p class="hero-role reveal" style="--delay: 160ms">Full-Stack Web Developer <span aria-hidden="true">|</span> WordPress &amp; WooCommerce Specialist</p>
+
+          <p class="hero-typed reveal mono" style="--delay: 200ms">
+            <span class="prompt" aria-hidden="true">&gt;</span> I build
+            <span class="sr-only">custom WordPress plugins, WooCommerce extensions, scalable PHP backends and modern web applications.</span>
+            <span class="typed" aria-hidden="true" data-typed='["custom WordPress plugins","WooCommerce extensions","scalable PHP backends","modern web applications"]'>custom WordPress plugins</span><span class="caret" aria-hidden="true"></span>
+          </p>
+
+          <p class="hero-intro reveal" style="--delay: 240ms">
+            With 7 years of experience, I build scalable websites, custom WordPress solutions, WooCommerce extensions and modern web applications.
+            My primary expertise is PHP-based development, with a growing focus on Laravel, React and modern JavaScript technologies.
+          </p>
+
+          <div class="hero-actions reveal" style="--delay: 320ms">
+            <a class="btn btn-primary" href="#projects">View My Projects <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-outline" href="assets/resume/resume.pdf?v=6" download="Manpreet-Singh-Resume.pdf"><i class="bi bi-download" aria-hidden="true"></i> Download Resume</a>
+            <a class="btn btn-ghost" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="hero-meta reveal" style="--delay: 400ms">
+            <div class="hero-social">
+              <!-- Replace with your real profile URLs -->
+              <a class="icon-btn" href="https://github.com/manpreetdev21" target="_blank" rel="noopener" aria-label="GitHub profile"><i class="bi bi-github" aria-hidden="true"></i></a>
+              <a class="icon-btn" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener" aria-label="LinkedIn profile"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            </div>
+            <ul class="badge-list" aria-label="Core technologies">
+              <li class="badge">PHP</li>
+              <li class="badge">WordPress</li>
+              <li class="badge">WooCommerce</li>
+              <li class="badge">MySQL</li>
+              <li class="badge">JavaScript</li>
+              <li class="badge">Laravel</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" style="--delay: 200ms">
+          <div class="code-window" role="img" aria-label="Code editor showing a PHP class that registers a WordPress custom post type and shortcode">
+            <div class="code-window-bar">
+              <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+              <span class="code-file mono">class-booking.php</span>
+            </div>
+<pre class="code mono" aria-hidden="true"><code><span class="tk-com">// Registers booking features</span>
+<span class="tk-key">final class</span> <span class="tk-cls">Booking_Plugin</span> {
+
+  <span class="tk-key">public function</span> <span class="tk-fn">register</span>(): <span class="tk-key">void</span> {
+    <span class="tk-fn">add_action</span>( <span class="tk-str">'init'</span>, [ <span class="tk-var">$this</span>, <span class="tk-str">'types'</span> ] );
+    <span class="tk-fn">add_shortcode</span>( <span class="tk-str">'booking_form'</span>,
+      [ <span class="tk-var">$this</span>, <span class="tk-str">'render'</span> ] );
+  }
+
+  <span class="tk-key">public function</span> <span class="tk-fn">types</span>(): <span class="tk-key">void</span> {
+    <span class="tk-fn">register_post_type</span>( <span class="tk-str">'booking'</span>, [
+      <span class="tk-str">'public'</span>   =&gt; <span class="tk-key">false</span>,
+      <span class="tk-str">'show_ui'</span>  =&gt; <span class="tk-key">true</span>,
+    ] );
+  }
+}</code></pre>
+          </div>
+          <div class="float-chip float-chip-1"><i class="bi bi-wordpress" aria-hidden="true"></i> Plugin on WordPress.org</div>
+          <div class="float-chip float-chip-2"><i class="bi bi-cart3" aria-hidden="true"></i> WooCommerce hooks</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ About ============ -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <figure class="about-photo reveal">
+          <img src="assets/images/profile.jpg" alt="Portrait of Manpreet Singh wearing a light checked blazer over a black kurta" width="640" height="800" loading="lazy" decoding="async">
+        </figure>
+
+        <div class="about-content">
+          <p class="section-kicker reveal mono">01 / About</p>
+          <h2 class="section-title reveal" id="about-title">A PHP developer who builds what the business actually needs.</h2>
+          <div class="about-text reveal">
+            <p>
+              I'm a full-stack web developer at Neoventis in Chandigarh, with 7 years of experience and a strong foundation in PHP-based development. Most of my work lives in the
+              WordPress and WooCommerce ecosystem — building custom themes and plugins from scratch, extending online stores with
+              tailored functionality, and creating admin experiences that make complex settings simple to manage.
+            </p>
+            <p>
+              On the backend I work with PHP and MySQL to build reliable business logic, REST API integrations, payment gateway
+              connections and booking workflows. On the frontend I turn designs into responsive, accessible interfaces and keep
+              performance in mind from the first line of code.
+            </p>
+            <p>
+              I'm continuously improving my skills in <strong>Laravel</strong>, <strong>React</strong> and advanced
+              <strong>JavaScript</strong> development, with the goal of building complete, modern
+              full-stack applications.
+            </p>
+          </div>
+
+          <h3 class="subheading reveal">What I work on</h3>
+          <ul class="check-grid reveal">
+            <li><i class="bi bi-palette" aria-hidden="true"></i> Custom WordPress themes</li>
+            <li><i class="bi bi-plug" aria-hidden="true"></i> Custom WordPress plugins</li>
+            <li><i class="bi bi-cart3" aria-hidden="true"></i> WooCommerce customisation &amp; integrations</li>
+            <li><i class="bi bi-database" aria-hidden="true"></i> PHP &amp; MySQL backend development</li>
+            <li><i class="bi bi-sliders" aria-hidden="true"></i> Custom admin dashboards &amp; settings panels</li>
+            <li><i class="bi bi-hdd-network" aria-hidden="true"></i> REST API integration</li>
+            <li><i class="bi bi-phone" aria-hidden="true"></i> Responsive frontend development</li>
+            <li><i class="bi bi-speedometer2" aria-hidden="true"></i> Website performance optimisation</li>
+            <li><i class="bi bi-credit-card" aria-hidden="true"></i> Payment gateway integration</li>
+            <li><i class="bi bi-calendar-check" aria-hidden="true"></i> Booking &amp; reservation functionality</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Skills ============ -->
+    <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker reveal mono">02 / Skills</p>
+          <h2 class="section-title reveal" id="skills-title">Technical toolkit</h2>
+          <p class="section-lead reveal">The technologies I use day to day to design, build and ship web projects.</p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="card skill-card glow-card reveal">
+            <div class="card-icon"><i class="bi bi-server" aria-hidden="true"></i></div>
+            <h3>Backend Development</h3>
+            <p>Business logic, data and integrations.</p>
+            <ul class="badge-list">
+              <li class="badge">PHP</li><li class="badge">MySQL</li><li class="badge">Laravel</li>
+              <li class="badge">WordPress</li><li class="badge">WooCommerce</li><li class="badge">REST APIs</li>
+              <li class="badge">OAuth 2.0</li><li class="badge">Microsoft Graph</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card glow-card reveal" style="--delay: 80ms">
+            <div class="card-icon"><i class="bi bi-window" aria-hidden="true"></i></div>
+            <h3>Frontend Development</h3>
+            <p>Responsive, accessible interfaces.</p>
+            <ul class="badge-list">
+              <li class="badge">HTML5</li><li class="badge">CSS3</li><li class="badge">JavaScript ES6+</li>
+              <li class="badge">Bootstrap 5</li><li class="badge">Tailwind CSS</li><li class="badge">React.js</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card glow-card reveal" style="--delay: 160ms">
+            <div class="card-icon"><i class="bi bi-shop" aria-hidden="true"></i></div>
+            <h3>CMS &amp; Ecommerce</h3>
+            <p>Content platforms and online stores.</p>
+            <ul class="badge-list">
+              <li class="badge">WordPress</li><li class="badge">WooCommerce</li>
+              <li class="badge">Custom Themes</li><li class="badge">Custom Plugins</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card glow-card reveal" style="--delay: 240ms">
+            <div class="card-icon"><i class="bi bi-tools" aria-hidden="true"></i></div>
+            <h3>Development Tools</h3>
+            <p>Workflow, versioning and environments.</p>
+            <ul class="badge-list">
+              <li class="badge">Git</li><li class="badge">GitHub</li><li class="badge">VS Code</li>
+              <li class="badge">Composer</li><li class="badge">npm</li><li class="badge">Apache</li><li class="badge">MySQL</li>
+              <li class="badge">PHPUnit</li><li class="badge">PHPCS</li><li class="badge">WP-CLI</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Projects ============ -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker reveal mono">03 / Projects</p>
+          <h2 class="section-title reveal" id="projects-title">Featured work</h2>
+          <p class="section-lead reveal">A selection of plugins, store customisations and ongoing development work.</p>
+        </header>
+
+        <!--
+          Each card: replace the image in assets/images/ with a real screenshot (1200x750 works best).
+          To add links, place these inside .project-links:
+            <a class="btn btn-outline btn-sm" href="PROJECT-URL" target="_blank" rel="noopener">View Project <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+            <a class="icon-btn" href="GITHUB-URL" target="_blank" rel="noopener" aria-label="Source code on GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+        -->
+        <div class="projects-grid">
+          <article class="card project-card glow-card reveal">
+            <figure class="project-media">
+              <img src="assets/images/project-1.jpg" alt="Preview graphic for the Mail Designer for Contact Form 7 WordPress plugin" width="1200" height="750" loading="lazy" decoding="async">
+              <span class="status status-live">Published Plugin</span>
+            </figure>
+            <div class="project-body">
+              <p class="project-type mono">WordPress Plugin</p>
+              <h3>Mail Designer for Contact Form 7</h3>
+              <p>Reusable, brandable email templates for Contact Form 7. Design once, assign to any form and keep every submission — now at v2.0.1 on WordPress.org.</p>
+              <ul class="project-points">
+                <li>Visual drag-and-drop email block builder</li>
+                <li>Applied at runtime, never overwrites CF7 mail settings</li>
+                <li>Submissions saved with email delivery result</li>
+                <li>Nine starter templates, JSON import &amp; export</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP</li><li class="badge">WordPress</li><li class="badge">Contact Form 7</li><li class="badge">SVN</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://wordpress.org/plugins/manpreetdev-mail-designer-for-contact-form-7/" target="_blank" rel="noopener">View Project <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+                <a class="icon-btn" href="https://github.com/manpreetdev21/manpreetdev-mail-designer-for-contact-form-7" target="_blank" rel="noopener" aria-label="Mail Designer source code on GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 80ms">
+            <figure class="project-media">
+              <img src="assets/images/project-2.jpg" alt="Preview graphic for the LulaBand custom WooCommerce ordering project" width="1200" height="750" loading="lazy" decoding="async">
+              <span class="status">Client Project</span>
+            </figure>
+            <div class="project-body">
+              <p class="project-type mono">WooCommerce Customisation</p>
+              <h3>Custom WooCommerce Development – LulaBand</h3>
+              <p>Custom WooCommerce functionality for a bracelet ordering system.</p>
+              <ul class="project-points">
+                <li>Custom My Account functionality</li>
+                <li>Order item &amp; quantity-based forms</li>
+                <li>Custom product-related data management</li>
+                <li>WooCommerce hooks &amp; filters</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">WooCommerce</li><li class="badge">PHP</li><li class="badge">JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <span class="project-note"><i class="bi bi-lock" aria-hidden="true"></i> Private client work</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 160ms">
+            <figure class="project-media">
+              <img src="assets/images/project-3.jpg" alt="Preview graphic for the WooCommerce coupon and discount system" width="1200" height="750" loading="lazy" decoding="async">
+              <span class="status">Client Project</span>
+            </figure>
+            <div class="project-body">
+              <p class="project-type mono">WooCommerce Custom Development</p>
+              <h3>WooCommerce Coupon &amp; Discount System</h3>
+              <p>Custom discount and coupon functionality for ecommerce websites.</p>
+              <ul class="project-points">
+                <li>Tier-based discounts &amp; minimum purchase rules</li>
+                <li>Category-based quantity discounts</li>
+                <li>Sale product exclusions</li>
+                <li>Custom WooCommerce validation logic</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">WooCommerce</li><li class="badge">PHP</li><li class="badge">WordPress</li>
+              </ul>
+              <div class="project-links">
+                <span class="project-note"><i class="bi bi-lock" aria-hidden="true"></i> Private client work</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal">
+            <figure class="project-media">
+              <img src="assets/images/project-4.jpg" alt="Preview graphic for the WordPress booking system plugin" width="1200" height="750" loading="lazy" decoding="async">
+              <span class="status status-progress">In Development</span>
+            </figure>
+            <div class="project-body">
+              <p class="project-type mono">Custom WordPress Plugin</p>
+              <h3>WordPress Booking System</h3>
+              <p>Planning and implementation of booking functionality with custom administration features.</p>
+              <ul class="project-points">
+                <li>Custom post types for staff &amp; services</li>
+                <li>Booking calendar &amp; time slot management</li>
+                <li>Admin settings</li>
+                <li>Shortcodes &amp; frontend booking interface</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP</li><li class="badge">WordPress</li><li class="badge">JavaScript</li><li class="badge">MySQL</li>
+              </ul>
+              <div class="project-links">
+                <span class="project-note"><i class="bi bi-hourglass-split" aria-hidden="true"></i> Details coming soon</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 80ms">
+            <figure class="project-media">
+              <img src="assets/images/project-5.jpg" alt="Preview graphic for the custom WordPress meta box plugin" width="1200" height="750" loading="lazy" decoding="async">
+              <span class="status status-live">Open Source</span>
+            </figure>
+            <div class="project-body">
+              <p class="project-type mono">WordPress Plugin Development</p>
+              <h3>ManpreetDev Custom Fields and Meta Boxes</h3>
+              <p>Field groups, meta boxes and a developer-friendly field API for WordPress. Currently at v1.17.13.</p>
+              <ul class="project-points">
+                <li>Field groups, repeater &amp; flexible content</li>
+                <li>Frontend forms, REST API &amp; blocks</li>
+                <li>Module-based architecture with a service container</li>
+                <li>Admin UI, integrations &amp; test coverage</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP OOP</li><li class="badge">WordPress</li><li class="badge">JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/manpreetdev-custom-fields-meta-boxes" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subheading reveal">Open source on GitHub</h3>
+        <div class="projects-grid">
+          <article class="card project-card glow-card reveal">
+            <div class="project-body">
+              <p class="project-type mono">Calculator Plugin</p>
+              <h3>WP Mortgage Calculator</h3>
+              <p>A mortgage calculator widget and shortcode with a built-in amortization schedule popup.</p>
+              <ul class="project-points">
+                <li>Shortcode &amp; widget</li>
+                <li>Loan balance &amp; cost breakdown charts</li>
+                <li>15- vs 30-year comparison</li>
+                <li>52 currencies &amp; configurable styling</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP</li><li class="badge">WordPress</li><li class="badge">JavaScript</li><li class="badge">Chart.js</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/wp-mortgage-calculator" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 80ms">
+            <div class="project-body">
+              <p class="project-type mono">SEO Plugin</p>
+              <h3>WP Custom SEO</h3>
+              <p>Modern SEO management for WordPress with an AI assistant.</p>
+              <ul class="project-points">
+                <li>On-page SEO, schema graph &amp; sitemaps</li>
+                <li>Redirect manager &amp; 404 monitor</li>
+                <li>Bulk editor &amp; internal link graph</li>
+                <li>Site audit, WP-CLI &amp; WooCommerce support</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP</li><li class="badge">WordPress</li><li class="badge">AI</li><li class="badge">WP-CLI</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/wp-custom-seo" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 160ms">
+            <div class="project-body">
+              <p class="project-type mono">WooCommerce Plugin</p>
+              <h3>Woo Custom CSS</h3>
+              <p>Layout and style editor for WooCommerce on custom themes, driven by CSS variables. Currently at v2.0.0.</p>
+              <ul class="project-points">
+                <li>Shop, product, cart, checkout &amp; account pages</li>
+                <li>Settings tab inside WooCommerce</li>
+                <li>Extra CSS editors for tablet &amp; mobile</li>
+                <li>HPOS &amp; block checkout compatible</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">WooCommerce</li><li class="badge">PHP</li><li class="badge">CSS3</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/woo-custom-css" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal">
+            <div class="project-body">
+              <p class="project-type mono">Taxonomy Plugin</p>
+              <h3>Advanced Taxonomy Image Banner</h3>
+              <p>Adds main image and banner image options to WordPress taxonomies.</p>
+              <ul class="project-points">
+                <li>Main image option</li>
+                <li>Banner image option</li>
+                <li>Namespaced, Composer-autoloaded classes</li>
+                <li>WordPress 5.6+ &amp; PHP 7.4+</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP OOP</li><li class="badge">WordPress</li><li class="badge">Composer</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/advanced-taxonomy-image-banner" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 80ms">
+            <div class="project-body">
+              <p class="project-type mono">Media Plugin</p>
+              <h3>ManpreetDev HEIC to JPG Converter</h3>
+              <p>Converts iPhone HEIC/HEIF photos to JPG or PNG in the browser, so the server needs no ImageMagick.</p>
+              <ul class="project-points">
+                <li>Converts on upload &amp; for existing media</li>
+                <li>Keeps attachment IDs &amp; updates old links</li>
+                <li>Elementor &amp; block editor support</li>
+                <li>Conversion logs with CSV export</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP</li><li class="badge">WordPress</li><li class="badge">JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/manpreetdev-heic-to-jpg-converter" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 160ms">
+            <div class="project-body">
+              <p class="project-type mono">Payment Add-on</p>
+              <h3>Apple Pay &amp; Google Pay for WP Booking System</h3>
+              <p>Adds Apple Pay and Google Pay to WP Booking System, processed through PayPal.</p>
+              <ul class="project-points">
+                <li>Booking flow left unchanged</li>
+                <li>Works alongside the PayPal Buttons Add-on</li>
+                <li>Secret never sent to the browser</li>
+                <li>Sandbox &amp; live environments</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP</li><li class="badge">WordPress</li><li class="badge">PayPal</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/wp-booking-system-custom-paypal-apple-google-pay" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-more reveal">
+          <a class="btn btn-primary" href="https://github.com/manpreetdev21?tab=repositories" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> See all repositories</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ WordPress Plugin Development ============ -->
+    <section class="section section-alt" id="plugins" aria-labelledby="plugins-title">
+      <div class="container plugins-grid">
+        <div>
+          <p class="section-kicker reveal mono">04 / WordPress</p>
+          <h2 class="section-title reveal" id="plugins-title">WordPress plugin development</h2>
+          <p class="section-lead reveal">
+            I build plugins from scratch using the WordPress Plugin API — structured, secure and ready for release.
+          </p>
+          <ul class="feature-grid reveal">
+            <li><i class="bi bi-box-seam" aria-hidden="true"></i><span>Plugins built from scratch</span></li>
+            <li><i class="bi bi-plug" aria-hidden="true"></i><span>WordPress Plugin API</span></li>
+            <li><i class="bi bi-diagram-3" aria-hidden="true"></i><span>Actions, hooks &amp; filters</span></li>
+            <li><i class="bi bi-database" aria-hidden="true"></i><span>Custom database operations</span></li>
+            <li><i class="bi bi-sliders" aria-hidden="true"></i><span>Admin settings pages</span></li>
+            <li><i class="bi bi-code-square" aria-hidden="true"></i><span>Shortcodes</span></li>
+            <li><i class="bi bi-cart3" aria-hidden="true"></i><span>WooCommerce integrations</span></li>
+            <li><i class="bi bi-shield-check" aria-hidden="true"></i><span>Security, nonces &amp; sanitisation</span></li>
+            <li><i class="bi bi-cloud-upload" aria-hidden="true"></i><span>WordPress.org submission &amp; SVN releases</span></li>
+          </ul>
+        </div>
+
+        <article class="card plugin-feature reveal" style="--delay: 120ms">
+          <div class="plugin-feature-head">
+            <div class="plugin-icon"><i class="bi bi-envelope-paper" aria-hidden="true"></i></div>
+            <div>
+              <span class="status status-live status-inline">Published on WordPress.org</span>
+              <h3>ManpreetDev Mail Designer for Contact Form 7</h3>
+            </div>
+          </div>
+          <p>
+            Reusable, brandable email templates for Contact Form 7, with a visual block builder and saved submissions — built, reviewed
+            and released through the official WordPress.org plugin directory, now at v2.0.1.
+          </p>
+          <ol class="release-flow">
+            <li><span class="mono">01</span> Build</li>
+            <li><span class="mono">02</span> Sanitise &amp; escape</li>
+            <li><span class="mono">03</span> Plugin review</li>
+            <li><span class="mono">04</span> SVN release</li>
+          </ol>
+          <a class="btn btn-primary" href="https://wordpress.org/plugins/manpreetdev-mail-designer-for-contact-form-7/" target="_blank" rel="noopener">
+            <i class="bi bi-wordpress" aria-hidden="true"></i> View on WordPress.org
+          </a>
+          <a class="btn btn-outline" href="https://github.com/manpreetdev21/manpreetdev-mail-designer-for-contact-form-7" target="_blank" rel="noopener">
+            <i class="bi bi-github" aria-hidden="true"></i> Source on GitHub
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ Experience ============ -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker reveal mono">05 / Experience</p>
+          <h2 class="section-title reveal" id="experience-title">Development experience</h2>
+          <p class="section-lead reveal">The kind of work I've handled across 7 years of real projects.</p>
+        </header>
+
+        <!--
+          To add employer / role / dates to an entry, insert above its <h3>:
+            <p class="timeline-meta mono">Company Name · Role · 20XX – Present</p>
+        -->
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <h3>WordPress Websites &amp; Custom Themes</h3>
+            <p>Building complete WordPress websites and custom themes from design to launch, with clean templates and maintainable structure.</p>
+            <ul class="badge-list badge-list-sm"><li class="badge">WordPress</li><li class="badge">PHP</li><li class="badge">Theme Development</li></ul>
+          </li>
+          <li class="timeline-item reveal">
+            <h3>WordPress Plugin Development</h3>
+            <p>Developing custom plugins with admin settings, shortcodes, custom post types and secure data handling — including a published WordPress.org plugin.</p>
+            <ul class="badge-list badge-list-sm"><li class="badge">Plugin API</li><li class="badge">Hooks &amp; Filters</li><li class="badge">SVN</li></ul>
+          </li>
+          <li class="timeline-item reveal">
+            <h3>WooCommerce Custom Functionality</h3>
+            <p>Extending WooCommerce stores with custom account areas, ordering forms, discount rules and validation logic.</p>
+            <ul class="badge-list badge-list-sm"><li class="badge">WooCommerce</li><li class="badge">PHP</li><li class="badge">JavaScript</li></ul>
+          </li>
+          <li class="timeline-item reveal">
+            <h3>Payment Gateways &amp; PHP Backend</h3>
+            <p>Integrating payment gateways, including Apple Pay and Google Pay through PayPal, and building PHP/MySQL backend logic, REST API connections and booking workflows.</p>
+            <ul class="badge-list badge-list-sm"><li class="badge">PHP</li><li class="badge">MySQL</li><li class="badge">REST APIs</li></ul>
+          </li>
+          <li class="timeline-item reveal">
+            <h3>Frontend UI Implementation</h3>
+            <p>Turning designs into responsive, accessible interfaces with HTML, CSS, JavaScript and modern CSS frameworks.</p>
+            <ul class="badge-list badge-list-sm"><li class="badge">HTML5</li><li class="badge">CSS3</li><li class="badge">Bootstrap</li><li class="badge">Tailwind</li></ul>
+          </li>
+          <li class="timeline-item reveal">
+            <h3>Troubleshooting &amp; Optimisation</h3>
+            <p>Diagnosing bugs, plugin conflicts and slow pages, then improving load times and overall site stability.</p>
+            <ul class="badge-list badge-list-sm"><li class="badge">Debugging</li><li class="badge">Performance</li></ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Currently Learning ============ -->
+    <section class="section section-alt" id="learning" aria-labelledby="learning-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="section-kicker reveal mono">06 / Growth</p>
+          <h2 class="section-title reveal" id="learning-title">Currently learning</h2>
+          <p class="section-lead reveal">My roadmap from PHP specialist to full-stack application developer.</p>
+        </header>
+
+        <ol class="roadmap">
+          <li class="card roadmap-card reveal">
+            <span class="roadmap-step mono">01</span>
+            <i class="bi bi-braces" aria-hidden="true"></i>
+            <h3>Advanced JavaScript</h3>
+            <p>Async patterns, modules and writing cleaner, more scalable browser code.</p>
+          </li>
+          <li class="card roadmap-card reveal" style="--delay: 60ms">
+            <span class="roadmap-step mono">02</span>
+            <i class="bi bi-filetype-jsx" aria-hidden="true"></i>
+            <h3>React.js</h3>
+            <p>Components, hooks and state management for interactive interfaces.</p>
+          </li>
+          <li class="card roadmap-card reveal" style="--delay: 120ms">
+            <span class="roadmap-step mono">03</span>
+            <i class="bi bi-layers" aria-hidden="true"></i>
+            <h3>Laravel</h3>
+            <p>Routing, Eloquent ORM, migrations and structured MVC applications.</p>
+          </li>
+          <li class="card roadmap-card reveal" style="--delay: 180ms">
+            <span class="roadmap-step mono">04</span>
+            <i class="bi bi-intersect" aria-hidden="true"></i>
+            <h3>React + Laravel</h3>
+            <p>Connecting a React frontend to a Laravel API as one application.</p>
+          </li>
+          <li class="card roadmap-card reveal">
+            <span class="roadmap-step mono">05</span>
+            <i class="bi bi-hdd-network" aria-hidden="true"></i>
+            <h3>Modern API Development</h3>
+            <p>RESTful design, authentication and well-documented endpoints.</p>
+          </li>
+          <li class="card roadmap-card reveal" style="--delay: 60ms">
+            <span class="roadmap-step mono">06</span>
+            <i class="bi bi-diagram-2" aria-hidden="true"></i>
+            <h3>Full-Stack Architecture</h3>
+            <p>Planning complete applications — data, backend, frontend and deployment.</p>
+          </li>
+          <li class="card roadmap-card reveal" style="--delay: 120ms">
+            <span class="roadmap-step mono">07</span>
+            <i class="bi bi-window-stack" aria-hidden="true"></i>
+            <h3>Next.js</h3>
+            <p>Learning the framework by building a dashboard app.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ Contact ============ -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-kicker reveal mono">07 / Contact</p>
+          <h2 class="section-title reveal" id="contact-title">Let's build something together.</h2>
+          <p class="section-lead reveal">
+            Have a WordPress, WooCommerce or PHP project in mind, or a role you think I'd fit? Send me a message and I'll get back to you.
+          </p>
+
+          <!-- Replace placeholder URLs and email with your own -->
+          <ul class="contact-links reveal">
+            <li><a href="mailto:manpreetsinghmani64@gmail.com"><i class="bi bi-envelope" aria-hidden="true"></i><span><small>Email</small>manpreetsinghmani64@gmail.com</span></a></li>
+            <li><a href="https://github.com/manpreetdev21" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i><span><small>GitHub</small>github.com/manpreetdev21</span></a></li>
+            <li><a href="https://profiles.wordpress.org/manpreetdev21/" target="_blank" rel="noopener"><i class="bi bi-wordpress" aria-hidden="true"></i><span><small>WordPress.org</small>profiles.wordpress.org/manpreetdev21</span></a></li>
+            <li><a href="https://www.upwork.com/freelancers/your-profile" target="_blank" rel="noopener"><i class="bi bi-briefcase" aria-hidden="true"></i><span><small>Upwork</small>Hire me on Upwork</span></a></li>
+          </ul>
+        </div>
+
+        <!--
+          No backend yet: without data-endpoint the form opens the visitor's email app (mailto).
+          To connect a service (Formspree, a PHP handler, etc.) set data-endpoint="https://..." — the form will POST to it.
+        -->
+        <form class="card contact-form reveal" id="contact-form" data-email="manpreetsinghmani64@gmail.com" style="--delay: 120ms">
+          <div class="form-row">
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Your name">
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" required maxlength="150" placeholder="you@example.com">
+            </div>
+          </div>
+          <div class="field">
+            <label for="cf-subject">Subject</label>
+            <input id="cf-subject" name="subject" type="text" required maxlength="150" placeholder="Project enquiry">
+          </div>
+          <div class="field">
+            <label for="cf-message">Message</label>
+            <textarea id="cf-message" name="message" rows="6" required maxlength="3000" placeholder="Tell me about your project…"></textarea>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit"><i class="bi bi-send" aria-hidden="true"></i> Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="logo" href="#home" aria-label="Manpreet Singh — back to top">MS<span>.</span></a>
+      <p>&copy; <span id="year">2026</span> Manpreet Singh. Built with HTML, CSS &amp; JavaScript.</p>
+      <div class="footer-social">
+        <a class="icon-btn" href="https://github.com/manpreetdev21" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+        <a class="icon-btn" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+        <a class="icon-btn" href="https://wordpress.org/plugins/manpreetdev-mail-designer-for-contact-form-7/" target="_blank" rel="noopener" aria-label="WordPress.org plugin"><i class="bi bi-wordpress" aria-hidden="true"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <a class="back-to-top" href="#home" aria-label="Back to top"><i class="bi bi-arrow-up" aria-hidden="true"></i></a>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
