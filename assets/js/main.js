@@ -114,18 +114,34 @@ if (typed && !reduceMotion) {
   setTimeout(tick, 2200);
 }
 
-/* ---------- Card cursor glow ---------- */
+/* ---------- 3D tilt: turns `target` towards the mouse while it is over `area` ---------- */
+function tilt(area, target, max) {
+  if (reduceMotion) return;
+  area.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    const rect = area.getBoundingClientRect();
+    target.style.setProperty('--rx', `${(0.5 - (e.clientY - rect.top) / rect.height) * max}deg`);
+    target.style.setProperty('--ry', `${((e.clientX - rect.left) / rect.width - 0.5) * max}deg`);
+  });
+  area.addEventListener('pointerleave', () => {
+    target.style.removeProperty('--rx');
+    target.style.removeProperty('--ry');
+  });
+}
+tilt(document.querySelector('.hero'), document.querySelector('.hero-stage'), 16);
+
+/* ---------- Card cursor glow & tilt ---------- */
 document.querySelectorAll('.glow-card').forEach((card) => {
   card.addEventListener('pointermove', (e) => {
     const rect = card.getBoundingClientRect();
     card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
     card.style.setProperty('--my', `${e.clientY - rect.top}px`);
   });
+  tilt(card, card, 8);
 });
 
 /* ---------- Contact form ----------
-   No backend yet. With data-endpoint set, the form POSTs JSON there;
-   otherwise it opens the visitor's email client with the message pre-filled. */
+   POSTs JSON to FormSubmit, which emails it. See the comment above the form in index.html. */
 const form = document.getElementById('contact-form');
 const formStatus = document.getElementById('form-status');
 
@@ -137,25 +153,20 @@ function setStatus(message, type = '') {
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
   const data = Object.fromEntries(new FormData(form));
-  const endpoint = form.dataset.endpoint;
-
-  if (!endpoint) {
-    const body = `${data.message}\n\n— ${data.name} (${data.email})`;
-    window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(data.subject)}&body=${encodeURIComponent(body)}`;
-    setStatus('Your email app should open with the message ready to send.', 'success');
-    return;
-  }
+  data._subject = `Portfolio: ${data.subject}`;
 
   const button = form.querySelector('button[type="submit"]');
   button.disabled = true;
   setStatus('Sending…');
   try {
-    const res = await fetch(endpoint, {
+    const res = await fetch(form.dataset.endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify(data),
     });
-    if (!res.ok) throw new Error(res.statusText);
+    // FormSubmit answers 200 with success "false" when it did not deliver (e.g. not activated yet)
+    const result = await res.json();
+    if (!res.ok || String(result.success) !== 'true') throw new Error(result.message);
     form.reset();
     setStatus('Thanks! Your message has been sent.', 'success');
   } catch (err) {

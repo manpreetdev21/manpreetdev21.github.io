@@ -271,7 +271,7 @@ strong { color: var(--text); font-weight: 600; }
 }
 .glow-card:hover::after { opacity: 1; }
 .glow-card:hover {
-  transform: translateY(-4px);
+  transform: perspective(900px) translateY(-4px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
   border-color: var(--border-strong);
   box-shadow: var(--shadow);
 }
@@ -488,7 +488,53 @@ strong { color: var(--text); font-weight: 600; }
 .hero-social { display: flex; gap: 10px; }
 
 /* Code window visual */
-.hero-visual { position: relative; }
+.hero-visual { position: relative; perspective: 1100px; }
+
+/* 3D stage: `rotate` sways on its own, `transform` follows the cursor (main.js) */
+.hero-stage {
+  position: relative;
+  transform-style: preserve-3d;
+  transform: rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+  transition: transform 0.3s var(--ease);
+  animation: sway 12s ease-in-out infinite alternate;
+}
+@keyframes sway { from { rotate: y -9deg; } to { rotate: y 9deg; } }
+
+.cube {
+  --size: 76px;
+  position: absolute;
+  width: var(--size);
+  height: var(--size);
+  pointer-events: none;
+  transform-style: preserve-3d;
+  transform: translateZ(90px) rotateX(-24deg) rotateY(32deg);
+  animation: cube-spin 18s linear infinite;
+}
+.cube i {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(196, 181, 253, 0.55);
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.94), rgba(59, 130, 246, 0.94));
+  backface-visibility: hidden;
+  color: #fff;
+  font-size: calc(var(--size) * 0.45);
+  transform: var(--face) translateZ(calc(var(--size) / 2));
+}
+.cube i:nth-child(1) { --face: rotateY(0deg); }
+.cube i:nth-child(2) { --face: rotateY(90deg); }
+.cube i:nth-child(3) { --face: rotateY(180deg); }
+.cube i:nth-child(4) { --face: rotateY(-90deg); }
+.cube i:nth-child(5) { --face: rotateX(90deg); }
+.cube i:nth-child(6) { --face: rotateX(-90deg); }
+.cube-1 { right: -18px; bottom: -40px; }
+.cube-2 { --size: 40px; top: -34px; left: 8%; animation-duration: 13s; animation-direction: reverse; }
+@keyframes cube-spin {
+  from { transform: translateZ(90px) rotateX(-24deg) rotateY(32deg); }
+  to { transform: translateZ(90px) rotateX(336deg) rotateY(392deg); }
+}
 
 .code-window {
   overflow: hidden;
@@ -548,7 +594,7 @@ strong { color: var(--text); font-weight: 600; }
 .float-chip i { color: var(--accent-text); font-size: 1rem; }
 .float-chip-1 { top: -18px; right: -12px; }
 .float-chip-2 { bottom: -20px; left: -20px; animation-delay: -3s; }
-@keyframes float { 50% { transform: translateY(-8px); } }
+@keyframes float { 0%, 100% { transform: translateZ(50px); } 50% { transform: translateZ(50px) translateY(-8px); } }
 
 /* ---------- About ---------- */
 .about-grid {
@@ -938,6 +984,23 @@ strong { color: var(--text); font-weight: 600; }
 }
 .js .reveal.is-visible { opacity: 1; translate: none; }
 
+/* Cards swing up in 3D instead of only sliding */
+.skills-grid,
+.projects-grid,
+.roadmap { perspective: 1400px; }
+.js .card.reveal {
+  rotate: x -16deg;
+  transform-origin: 50% 100%;
+  transition:
+    opacity 0.7s var(--ease) var(--delay, 0ms),
+    translate 0.7s var(--ease) var(--delay, 0ms),
+    rotate 0.9s var(--ease) var(--delay, 0ms),
+    transform 0.3s var(--ease),
+    border-color 0.3s,
+    box-shadow 0.3s;
+}
+.js .card.reveal.is-visible { rotate: x 0deg; transform-origin: 50% 50%; }
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -948,5 +1011,8 @@ strong { color: var(--text); font-weight: 600; }
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-  .js .reveal { opacity: 1; translate: none; }
+  .js .reveal,
+  .js .card.reveal { opacity: 1; translate: none; rotate: none; }
+  .hero-stage,
+  .cube { animation: none; }
 }

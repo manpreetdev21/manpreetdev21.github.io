@@ -61,7 +61,7 @@
           <li><a href="#experience">Experience</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
-        <a class="btn btn-primary btn-sm" href="assets/resume/resume.pdf?v=6" download="Manpreet-Singh-Resume.pdf">
+        <a class="btn btn-primary btn-sm" href="assets/resume/resume.pdf?v=7" download="Manpreet-Singh-Resume.pdf">
           <i class="bi bi-download" aria-hidden="true"></i> Resume
         </a>
       </div>
@@ -104,7 +104,7 @@
 
           <div class="hero-actions reveal" style="--delay: 320ms">
             <a class="btn btn-primary" href="#projects">View My Projects <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
-            <a class="btn btn-outline" href="assets/resume/resume.pdf?v=6" download="Manpreet-Singh-Resume.pdf"><i class="bi bi-download" aria-hidden="true"></i> Download Resume</a>
+            <a class="btn btn-outline" href="assets/resume/resume.pdf?v=7" download="Manpreet-Singh-Resume.pdf"><i class="bi bi-download" aria-hidden="true"></i> Download Resume</a>
             <a class="btn btn-ghost" href="#contact">Contact Me</a>
           </div>
 
@@ -126,6 +126,7 @@
         </div>
 
         <div class="hero-visual reveal" style="--delay: 200ms">
+          <div class="hero-stage">
           <div class="code-window" role="img" aria-label="Code editor showing a PHP class that registers a WordPress custom post type and shortcode">
             <div class="code-window-bar">
               <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
@@ -148,8 +149,25 @@
   }
 }</code></pre>
           </div>
-          <div class="float-chip float-chip-1"><i class="bi bi-wordpress" aria-hidden="true"></i> Plugin on WordPress.org</div>
+          <div class="float-chip float-chip-1"><i class="bi bi-wordpress" aria-hidden="true"></i> 2 plugins on WordPress.org</div>
           <div class="float-chip float-chip-2"><i class="bi bi-cart3" aria-hidden="true"></i> WooCommerce hooks</div>
+          <div class="cube cube-1" aria-hidden="true">
+            <i class="bi bi-wordpress"></i>
+            <i class="bi bi-filetype-php"></i>
+            <i class="bi bi-cart3"></i>
+            <i class="bi bi-database"></i>
+            <i class="bi bi-braces"></i>
+            <i class="bi bi-code-slash"></i>
+          </div>
+          <div class="cube cube-2" aria-hidden="true">
+            <i class="bi bi-box"></i>
+            <i class="bi bi-box"></i>
+            <i class="bi bi-box"></i>
+            <i class="bi bi-box"></i>
+            <i class="bi bi-box"></i>
+            <i class="bi bi-box"></i>
+          </div>
+          </div>
         </div>
       </div>
     </section>
@@ -227,6 +245,7 @@
             <ul class="badge-list">
               <li class="badge">HTML5</li><li class="badge">CSS3</li><li class="badge">JavaScript ES6+</li>
               <li class="badge">Bootstrap 5</li><li class="badge">Tailwind CSS</li><li class="badge">React.js</li>
+              <li class="badge">Three.js</li><li class="badge">GSAP</li>
             </ul>
           </article>
 
@@ -260,7 +279,7 @@
         <header class="section-header">
           <p class="section-kicker reveal mono">03 / Projects</p>
           <h2 class="section-title reveal" id="projects-title">Featured work</h2>
-          <p class="section-lead reveal">A selection of plugins, store customisations and ongoing development work.</p>
+          <p class="section-lead reveal">A selection of plugins, store customisations, Laravel applications, 3D web work and ongoing development.</p>
         </header>
 
         <!--
@@ -370,12 +389,12 @@
           <article class="card project-card glow-card reveal" style="--delay: 80ms">
             <figure class="project-media">
               <img src="assets/images/project-5.jpg" alt="Preview graphic for the custom WordPress meta box plugin" width="1200" height="750" loading="lazy" decoding="async">
-              <span class="status status-live">Open Source</span>
+              <span class="status status-live">Published Plugin</span>
             </figure>
             <div class="project-body">
               <p class="project-type mono">WordPress Plugin Development</p>
               <h3>ManpreetDev Custom Fields and Meta Boxes</h3>
-              <p>Field groups, meta boxes and a developer-friendly field API for WordPress. Currently at v1.17.13.</p>
+              <p>Field groups, meta boxes and a developer-friendly field API for WordPress. Now on WordPress.org at v1.17.14.</p>
               <ul class="project-points">
                 <li>Field groups, repeater &amp; flexible content</li>
                 <li>Frontend forms, REST API &amp; blocks</li>
@@ -386,7 +405,95 @@
                 <li class="badge">PHP OOP</li><li class="badge">WordPress</li><li class="badge">JavaScript</li>
               </ul>
               <div class="project-links">
-                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/manpreetdev-custom-fields-meta-boxes" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+                <a class="btn btn-outline btn-sm" href="https://wordpress.org/plugins/manpreetdev-custom-fields-meta-boxes/" target="_blank" rel="noopener">View Project <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i></a>
+                <a class="icon-btn" href="https://github.com/manpreetdev21/manpreetdev-custom-fields-meta-boxes" target="_blank" rel="noopener" aria-label="Custom Fields and Meta Boxes source code on GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 160ms">
+            <figure class="project-media">
+              <img src="assets/images/project-7.jpg" alt="Screenshot of the Ember &amp; Oak 3D restaurant website" width="1200" height="750" loading="lazy" decoding="async">
+              <span class="status">Demo Project</span>
+            </figure>
+            <div class="project-body">
+              <p class="project-type mono">React 3D Website</p>
+              <h3>Ember &amp; Oak – 3D Restaurant</h3>
+              <p>A five-scene WebGL restaurant website where the 3D scenes follow the scroll.</p>
+              <ul class="project-points">
+                <li>One persistent 3D canvas, one scene per section</li>
+                <li>GSAP ScrollTrigger &amp; Lenis smooth scrolling</li>
+                <li>Rendering quality adapts to the device</li>
+                <li>Demo booking form with tested validation</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">React</li><li class="badge">Three.js</li><li class="badge">GSAP</li><li class="badge">Tailwind CSS</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/react-restaurant-3d" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="subheading reveal">Laravel applications</h3>
+        <div class="projects-grid">
+          <article class="card project-card glow-card reveal">
+            <div class="project-body">
+              <p class="project-type mono">B2B Wholesale Platform</p>
+              <h3>Nala Distribution</h3>
+              <p>Wholesale ordering website for a food distributor, where approved trade customers see prices and place orders.</p>
+              <ul class="project-points">
+                <li>Customer approval, roles &amp; permissions</li>
+                <li>Quick order, coupons &amp; variable products</li>
+                <li>Shipping by postcode zone and weight</li>
+                <li>Admin with stock, CSV import &amp; sales charts</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">Laravel 13</li><li class="badge">MySQL</li><li class="badge">Alpine.js</li><li class="badge">Stripe</li>
+              </ul>
+              <div class="project-links">
+                <span class="project-note"><i class="bi bi-lock" aria-hidden="true"></i> Private client work</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 80ms">
+            <div class="project-body">
+              <p class="project-type mono">Laravel Rebuild</p>
+              <h3>Prem Astrologer</h3>
+              <p>Rebuild of a legacy PHP astrology website as a Laravel application with a shop and a full admin panel.</p>
+              <ul class="project-points">
+                <li>Kundli &amp; Gunamilan reports as PDF</li>
+                <li>Shop &amp; consultations with Razorpay</li>
+                <li>Import of the old website's data</li>
+                <li>Two-factor admin login, roles &amp; audit log</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">Laravel 13</li><li class="badge">MySQL</li><li class="badge">Tailwind CSS</li><li class="badge">Razorpay</li>
+              </ul>
+              <div class="project-links">
+                <span class="project-note"><i class="bi bi-lock" aria-hidden="true"></i> Private client work</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 160ms">
+            <div class="project-body">
+              <p class="project-type mono">Booking System &amp; REST API</p>
+              <h3>Gaming Lounge Booking</h3>
+              <p>Backend, REST API and admin dashboard for renting PS5, PC and VR stations by the hour.</p>
+              <ul class="project-points">
+                <li>Live availability, no double bookings</li>
+                <li>Peak, weekend &amp; holiday pricing</li>
+                <li>Razorpay payments &amp; refunds</li>
+                <li>QR code check-in and check-out</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">Laravel 13</li><li class="badge">Sanctum</li><li class="badge">REST API</li><li class="badge">Razorpay</li>
+              </ul>
+              <div class="project-links">
+                <span class="project-note"><i class="bi bi-lock" aria-hidden="true"></i> Private repository</span>
               </div>
             </div>
           </article>
@@ -395,6 +502,86 @@
         <h3 class="subheading reveal">Open source on GitHub</h3>
         <div class="projects-grid">
           <article class="card project-card glow-card reveal">
+            <div class="project-body">
+              <p class="project-type mono">WooCommerce API Integration</p>
+              <h3>Augmont Diamonds API</h3>
+              <p>Imports lab-grown diamonds from the Augmont Merchant API into WooCommerce and keeps them in sync. Currently at v1.7.0.</p>
+              <ul class="project-points">
+                <li>Search inventory &amp; import selected diamonds or all</li>
+                <li>Price adjustment, exchange rate &amp; per-product pricing</li>
+                <li>Availability &amp; price checked before payment</li>
+                <li>Import history, API logs &amp; CSV export</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">WooCommerce</li><li class="badge">PHP</li><li class="badge">REST API</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/augmont-diamonds-api" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 80ms">
+            <div class="project-body">
+              <p class="project-type mono">Audit Log Plugin</p>
+              <h3>ManpreetDev Web Logs</h3>
+              <p>Activity monitoring for WordPress: who did what, when, and with what result. Currently at v1.1.0.</p>
+              <ul class="project-points">
+                <li>Core, plugin, theme, WooCommerce &amp; email events</li>
+                <li>Automatic plugin discovery</li>
+                <li>Email alerts, CSV &amp; JSON export</li>
+                <li>Sensitive data masked, Multisite support</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP</li><li class="badge">WordPress</li><li class="badge">MySQL</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/manpreetdev-web-logs" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 160ms">
+            <div class="project-body">
+              <p class="project-type mono">WooCommerce Plugin</p>
+              <h3>ManpreetDev Variation Swatches</h3>
+              <p>Color, image, label and radio swatches for WooCommerce variations, shop pages and product filters.</p>
+              <ul class="project-points">
+                <li>Dual color, multicolor &amp; gradient swatches</li>
+                <li>Design settings with live preview</li>
+                <li>AJAX product filter widget, block &amp; shortcode</li>
+                <li>Overrides per product and per option</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">WooCommerce</li><li class="badge">PHP</li><li class="badge">JavaScript</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/manpreetdev-variation-swatches" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal">
+            <div class="project-body">
+              <p class="project-type mono">Email Plugin</p>
+              <h3>Microsoft 365 OAuth Mailer</h3>
+              <p>Sends all WordPress email through Microsoft 365 with OAuth 2.0 and the Microsoft Graph API.</p>
+              <ul class="project-points">
+                <li>No SMTP username or password</li>
+                <li>Tokens &amp; client secret encrypted at rest</li>
+                <li>Works with anything that calls wp_mail()</li>
+                <li>Test email, logs &amp; setup guide</li>
+              </ul>
+              <ul class="badge-list badge-list-sm" aria-label="Technologies">
+                <li class="badge">PHP</li><li class="badge">OAuth 2.0</li><li class="badge">Microsoft Graph</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/microsoft-365-oauth-mailer" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project-card glow-card reveal" style="--delay: 80ms">
             <div class="project-body">
               <p class="project-type mono">Calculator Plugin</p>
               <h3>WP Mortgage Calculator</h3>
@@ -414,47 +601,7 @@
             </div>
           </article>
 
-          <article class="card project-card glow-card reveal" style="--delay: 80ms">
-            <div class="project-body">
-              <p class="project-type mono">SEO Plugin</p>
-              <h3>WP Custom SEO</h3>
-              <p>Modern SEO management for WordPress with an AI assistant.</p>
-              <ul class="project-points">
-                <li>On-page SEO, schema graph &amp; sitemaps</li>
-                <li>Redirect manager &amp; 404 monitor</li>
-                <li>Bulk editor &amp; internal link graph</li>
-                <li>Site audit, WP-CLI &amp; WooCommerce support</li>
-              </ul>
-              <ul class="badge-list badge-list-sm" aria-label="Technologies">
-                <li class="badge">PHP</li><li class="badge">WordPress</li><li class="badge">AI</li><li class="badge">WP-CLI</li>
-              </ul>
-              <div class="project-links">
-                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/wp-custom-seo" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
-              </div>
-            </div>
-          </article>
-
           <article class="card project-card glow-card reveal" style="--delay: 160ms">
-            <div class="project-body">
-              <p class="project-type mono">WooCommerce Plugin</p>
-              <h3>Woo Custom CSS</h3>
-              <p>Layout and style editor for WooCommerce on custom themes, driven by CSS variables. Currently at v2.0.0.</p>
-              <ul class="project-points">
-                <li>Shop, product, cart, checkout &amp; account pages</li>
-                <li>Settings tab inside WooCommerce</li>
-                <li>Extra CSS editors for tablet &amp; mobile</li>
-                <li>HPOS &amp; block checkout compatible</li>
-              </ul>
-              <ul class="badge-list badge-list-sm" aria-label="Technologies">
-                <li class="badge">WooCommerce</li><li class="badge">PHP</li><li class="badge">CSS3</li>
-              </ul>
-              <div class="project-links">
-                <a class="btn btn-outline btn-sm" href="https://github.com/manpreetdev21/woo-custom-css" target="_blank" rel="noopener"><i class="bi bi-github" aria-hidden="true"></i> View on GitHub</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card project-card glow-card reveal">
             <div class="project-body">
               <p class="project-type mono">Taxonomy Plugin</p>
               <h3>Advanced Taxonomy Image Banner</h3>
@@ -474,7 +621,7 @@
             </div>
           </article>
 
-          <article class="card project-card glow-card reveal" style="--delay: 80ms">
+          <article class="card project-card glow-card reveal">
             <div class="project-body">
               <p class="project-type mono">Media Plugin</p>
               <h3>ManpreetDev HEIC to JPG Converter</h3>
@@ -494,7 +641,7 @@
             </div>
           </article>
 
-          <article class="card project-card glow-card reveal" style="--delay: 160ms">
+          <article class="card project-card glow-card reveal" style="--delay: 80ms">
             <div class="project-body">
               <p class="project-type mono">Payment Add-on</p>
               <h3>Apple Pay &amp; Google Pay for WP Booking System</h3>
@@ -592,7 +739,7 @@
           </li>
           <li class="timeline-item reveal">
             <h3>WordPress Plugin Development</h3>
-            <p>Developing custom plugins with admin settings, shortcodes, custom post types and secure data handling — including a published WordPress.org plugin.</p>
+            <p>Developing custom plugins with admin settings, shortcodes, custom post types and secure data handling — including two published on WordPress.org.</p>
             <ul class="badge-list badge-list-sm"><li class="badge">Plugin API</li><li class="badge">Hooks &amp; Filters</li><li class="badge">SVN</li></ul>
           </li>
           <li class="timeline-item reveal">
@@ -695,10 +842,14 @@
         </div>
 
         <!--
-          No backend yet: without data-endpoint the form opens the visitor's email app (mailto).
-          To connect a service (Formspree, a PHP handler, etc.) set data-endpoint="https://..." — the form will POST to it.
+          Submissions are emailed by FormSubmit (formsubmit.co). The first one sent from a new domain only
+          triggers an activation email: click its link once, then messages arrive in the inbox.
+          main.js posts to data-endpoint; action is the fallback when JavaScript is off.
         -->
-        <form class="card contact-form reveal" id="contact-form" data-email="manpreetsinghmani64@gmail.com" style="--delay: 120ms">
+        <form class="card contact-form reveal" id="contact-form" method="POST" action="https://formsubmit.co/manpreetsinghmani64@gmail.com" data-endpoint="https://formsubmit.co/ajax/manpreetsinghmani64@gmail.com" style="--delay: 120ms">
+          <input type="hidden" name="_subject" value="New message from your portfolio">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="form-row">
             <div class="field">
               <label for="cf-name">Name</label>
